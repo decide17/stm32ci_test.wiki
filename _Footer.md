@@ -6,9 +6,6 @@ graph TD;
     씨-->디; 
 
 
----
-title: Order example
----
 erDiagram
     CUSTOMER ||--o{ ORDER : places
     ORDER ||--|{ LINE-ITEM : contains
