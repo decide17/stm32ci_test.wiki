@@ -4,7 +4,9 @@ graph TD;
     A-->C; 
     B-->D; 
     씨-->디; 
+```
 
+```mermaid
 
 erDiagram
     CUSTOMER ||--o{ ORDER : places
